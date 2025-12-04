@@ -1,5 +1,4 @@
 # main.py
-# Script principal que lee palabras_entrada.txt, aplica syllabify y genera tokens_salida.txt
 from syllabifier import syllabify
 import csv
 from pathlib import Path
@@ -42,7 +41,6 @@ def procesar_archivo(inp=INPUT_FILE, out=OUTPUT_FILE, csv_out=CSV_OUTPUT):
         })
         print(f"{w:20} -> {separada}")
 
-    # Escribir tokens_salida.txt (formato tabular legible)
     try:
         with open(out, "w", encoding="utf-8") as f:
             # Encabezados
@@ -57,7 +55,6 @@ def procesar_archivo(inp=INPUT_FILE, out=OUTPUT_FILE, csv_out=CSV_OUTPUT):
     except Exception as e:
         print(f"ERROR al escribir {out}: {e}")
 
-    # Escribir CSV para tabla
     try:
         with open(csv_out, "w", encoding="utf-8", newline="") as csvfile:
             writer = csv.DictWriter(csvfile, fieldnames=["Palabra Original", "Separación Silábica", "Reglas Aplicadas"])

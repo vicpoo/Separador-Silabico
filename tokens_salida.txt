@@ -1,3 +1,3 @@
 Palabra Original     Separación Silábica       Reglas Aplicadas
 --------------------------------------------------------------------------------
-aire                 ai-re                     Diptongo; V-C-V
+daalek               da-a-lek                  Hiato (VF+VF); V-C-V
